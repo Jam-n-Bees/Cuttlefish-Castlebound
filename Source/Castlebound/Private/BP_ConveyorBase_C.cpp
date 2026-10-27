@@ -34,11 +34,12 @@ void ABP_ConveyorBase_C::Tick(float DeltaTime)
 	FRotator ArrowRotation = ArrowComponent->GetComponentRotation();
 	FVector ArrowVector = UKismetMathLibrary::GetForwardVector(ArrowRotation);
 	FString VectorAsString = ArrowVector.ToString();
-	for(AActor* Actor : Overlappers)
+	for(AActor* Shloop : Overlappers)
 	{
 		UE_LOG(LogTemp, Warning, TEXT("%f"), ArrowVector.X);
-		UE_LOG(LogTemp, Warning, TEXT("%f"), ArrowVector.Z);
+		UE_LOG(LogTemp, Warning, TEXT("%f"), ArrowVector.Z); 
 		UE_LOG(LogTemp, Warning, TEXT("%f"), ArrowVector.Y);
+		Shloop->AddActorWorldOffset(FVector((ArrowVector.X) * MoveForce, (ArrowVector.Y) * MoveForce, (ArrowVector.Z) * MoveForce),true);
 	}
 
 }
