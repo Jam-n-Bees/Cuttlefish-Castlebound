@@ -19,6 +19,8 @@
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/Plugins/DesignerToolsPlugin/DesignerToolsPlugin.uplugin" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Plugins/DesignerToolsPlugin/Source/DesignerToolsPlugin/Public/DesignerToolsPluginBPLibrary.h" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Source/Castlebound/Private/BP_ConveyorBase_C.cpp" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Source/Castlebound/Public/BP_ConveyorBase_C.h" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1,
@@ -40,10 +42,15 @@
     "Uproject.Castlebound.executor": "Run",
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "ezargs.lastUsed": "",
-    "git-widget-placeholder": "brendon-couch-co-op-camera-+-controller",
+    "ezargs.lastUsed": "conveyor",
+    "git-widget-placeholder": "artist",
     "rider.unittesting.toolwindow.stripe.button.shown": "true",
     "settings.editor.selected.configurable": "preferences.pluginManager"
+  },
+  "keyToStringList": {
+    "ezargs.argumentsList": [
+      "conveyor"
+    ]
   }
 }]]></component>
   <component name="RunManager">
