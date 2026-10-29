@@ -20,6 +20,16 @@ public:
 	class UArrowComponent* ArrowComponent;
 	UPROPERTY(EditAnywhere,BlueprintReadWrite) 
 	float MoveForce;
+	UPROPERTY(EditAnywhere,BlueprintReadWrite)
+	bool FanToggle;
+	UPROPERTY(EditAnywhere,BlueprintReadWrite)
+	bool ConveyorToggle;
+	UPROPERTY(EditAnywhere,BlueprintReadWrite)
+	bool ExponentialVertical;
+	UPROPERTY(EditAnywhere,BlueprintReadWrite)
+	bool ExponentialHorizontal;
+	
+	
 	
 	
 	
