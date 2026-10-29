@@ -24,6 +24,8 @@ ABP_ConveyorBase_C::ABP_ConveyorBase_C()
 // Called when the game starts or when spawned
 void ABP_ConveyorBase_C::BeginPlay()
 {
+	ArrowComponent->AttachToComponent(Scronkle, FAttachmentTransformRules::KeepWorldTransform);
+	Super::BeginPlay();
 	
 }
 
