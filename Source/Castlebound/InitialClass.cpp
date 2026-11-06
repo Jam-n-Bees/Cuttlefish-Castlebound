@@ -1,12 +1,12 @@
 // Fill out your copyright notice in the Description page of Project Settings.
 
 
-#include "InitialClass.h"
+#include "initialclass.h"
 
-InitialClass::InitialClass()
+initialclass::initialclass()
 {
 }
 
-InitialClass::~InitialClass()
+initialclass::~initialclass()
 {
 }

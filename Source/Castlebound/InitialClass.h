@@ -7,9 +7,9 @@
 /**
  * 
  */
-class CASTLEBOUND_API InitialClass
+class CASTLEBOUND_API initialclass
 {
 public:
-	InitialClass();
-	~InitialClass();
+	initialclass();
+	~initialclass();
 };
