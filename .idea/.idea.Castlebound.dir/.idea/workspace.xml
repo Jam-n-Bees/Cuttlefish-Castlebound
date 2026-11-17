@@ -54,7 +54,7 @@
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "ezargs.lastUsed": "conveyor",
-    "git-widget-placeholder": "fraser's-06/11-conveyer-build",
+    "git-widget-placeholder": "designer",
     "rider.unittesting.toolwindow.stripe.button.shown": "true",
     "settings.editor.selected.configurable": "preferences.pluginManager"
   },
@@ -71,7 +71,7 @@
         <option name="PLATFORM" value="Win64" />
         <option name="CURRENT_LAUNCH_PROFILE" value="Local" />
         <option name="EXECUTABLE_PATH" value="$PROJECT_DIR$/../../../../../Program Files/Epic Games/UE_5.6/Engine/Binaries/Win64/UnrealEditor-Win64-DebugGame.exe" />
-        <option name="MANDATORY_PROGRAM_PARAMETERS" value=" &quot;C:\Users\Student\Documents\GitHub\Cuttlefish-Castlebound\Castlebound.uproject&quot;" />
+        <option name="MANDATORY_PROGRAM_PARAMETERS" value=" &quot;C:\Users\Student\Documents\GitHub\Cuttlefish Castlebound\Castlebound.uproject&quot;" />
         <option name="CUSTOM_PROGRAM_PARAMETERS" value="" />
         <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../../../../../Program Files/Epic Games/UE_5.6" />
         <option name="PASS_PARENT_ENVS" value="1" />
@@ -97,7 +97,7 @@
         <option name="PLATFORM" value="Win64" />
         <option name="CURRENT_LAUNCH_PROFILE" value="Local" />
         <option name="EXECUTABLE_PATH" value="$PROJECT_DIR$/../../../../../Program Files/Epic Games/UE_5.6/Engine/Binaries/Win64/UnrealEditor.exe" />
-        <option name="MANDATORY_PROGRAM_PARAMETERS" value=" &quot;C:\Users\Student\Documents\GitHub\Cuttlefish-Castlebound\Castlebound.uproject&quot;" />
+        <option name="MANDATORY_PROGRAM_PARAMETERS" value=" &quot;C:\Users\Student\Documents\GitHub\Cuttlefish Castlebound\Castlebound.uproject&quot;" />
         <option name="CUSTOM_PROGRAM_PARAMETERS" value="" />
         <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../../../../../Program Files/Epic Games/UE_5.6" />
         <option name="PASS_PARENT_ENVS" value="1" />
