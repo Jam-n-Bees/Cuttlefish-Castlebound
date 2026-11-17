@@ -57,6 +57,6 @@ enum class EnumEnumButtonList : uint8
 	Button_46 UMETA(DisplayName = "Button_46"),
 	Button_47 UMETA(DisplayName = "Button_47"),
 	Button_48 UMETA(DisplayName = "Button_48"),
-	Button_49 UMETA(DisplayName = "Button_49"),
-	Button_50 UMETA(DisplayName = "Button_50")
+	DefaultON UMETA(DisplayName = "DefaultON"),
+	DefaultOFF UMETA(DisplayName = "DefaultOFF")
 };
