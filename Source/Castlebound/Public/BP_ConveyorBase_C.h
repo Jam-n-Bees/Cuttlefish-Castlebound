@@ -2,6 +2,8 @@
 
 #pragma once
 
+
+#include "EnumButtonList.h"
 #include "CoreMinimal.h"
 #include "GameFramework/Actor.h"
 #include "BP_ConveyorBase_C.generated.h"
@@ -28,8 +30,12 @@ public:
 	bool ExponentialVertical;
 	UPROPERTY(EditAnywhere,BlueprintReadWrite)
 	bool ExponentialHorizontal;
-	
-	
+	UPROPERTY(EditAnywhere,BlueprintReadWrite)
+	bool ActiveToggle;
+	UPROPERTY(EditAnywhere,BlueprintReadWrite)
+	TObjectPtr<UDataAsset> SwitchList;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Which Button Bool will this read?")
+	EnumEnumButtonList ButtonList;
 	
 	
 	

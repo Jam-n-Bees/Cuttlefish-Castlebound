@@ -40,7 +40,7 @@ void ABP_ConveyorBase_C::Tick(float DeltaTime)
 	FRotator ArrowRotation = ArrowComponent->GetComponentRotation();
 	FVector ArrowVector = UKismetMathLibrary::GetForwardVector(ArrowRotation);
 	FString VectorAsString = ArrowVector.ToString();
-	if (ConveyorToggle)
+	if (ConveyorToggle && ActiveToggle)
 	{
 		for(AActor* Shloop : OverlapActors)
 		{
@@ -51,7 +51,7 @@ void ABP_ConveyorBase_C::Tick(float DeltaTime)
 		}
 	}
 	
-	if (FanToggle)
+	if (FanToggle && ActiveToggle)
 	{
 		
 
