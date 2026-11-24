@@ -16,7 +16,20 @@
     <list default="true" id="4de55ca6-d36b-4eb4-999a-d88b095adfb2" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Castlebound.dir/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Castlebound.dir/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Castlebound/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Castlebound/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Plugins/DesignerToolsPlugin/DesignerToolsPlugin.uplugin" beforeDir="false" afterPath="$PROJECT_DIR$/Plugins/DesignerToolsPlugin/DesignerToolsPlugin.uplugin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/BrendonStuff/BP_Conveyor.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/BrendonStuff/BP_Conveyor.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/BrendonStuff/BP_ConveyorSmall_Right.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/BrendonStuff/BP_ConveyorSmall_Right.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/BrendonStuff/BP_Conveyor_SmallLeft.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/BrendonStuff/BP_Conveyor_SmallLeft.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/BrendonStuff/BP_VerticalAscend.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/BrendonStuff/BP_VerticalAscend.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/BrendonStuff/Switches/BPF_ReadButtonBool.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/BrendonStuff/Switches/BPF_ReadButtonBool.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/BrendonStuff/Switches/BP_ConduitTemplate.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/BrendonStuff/Switches/BP_ConduitTemplate.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/BrendonStuff/Switches/DA_SwitchList.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/BrendonStuff/Switches/DA_SwitchList.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/ThirdPerson/Blueprints/BP_MageCharacter.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/ThirdPerson/Blueprints/BP_MageCharacter.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/ThirdPerson/Blueprints/BP_ThirdPersonGameMode.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/ThirdPerson/Blueprints/BP_ThirdPersonGameMode.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/BrendonStuff/BrendonTestLevel/2/KF/0GDNLYBPLXUFMAFMIZOIA8.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/BrendonStuff/BrendonTestLevel/8/QZ/5H5EARAG6NPGASCP7SK7EO.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/BrendonStuff/BrendonTestLevel/E/QP/8SXVGSA2U4IR4UCV28ZO77.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/__ExternalActors__/BrendonStuff/BrendonTestLevel/E/QP/8SXVGSA2U4IR4UCV28ZO77.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Plugins/DesignerToolsPlugin/Content/DataAssets/DA_DevTools.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Plugins/DesignerToolsPlugin/Content/DataAssets/DA_DevTools.uasset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -31,6 +44,7 @@
   </component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/../../../../../Program Files/Epic Games/UE_5.6/Engine/Source/Runtime/Engine/Classes/Engine/DataAsset.h" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/../../../../../Program Files/Epic Games/UE_5.6/Engine/Source/Runtime/Engine/Classes/GameFramework/Actor.h" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/../../../../../Program Files/Epic Games/UE_5.6/Engine/Source/Runtime/Engine/Classes/GameFramework/Character.h" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Plugins/DesignerToolsPlugin/DesignerToolsPlugin.uplugin" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Plugins/DesignerToolsPlugin/Source/DesignerToolsPlugin/Public/DesignerToolsPluginBPLibrary.h" root0="FORCE_HIGHLIGHTING" />
@@ -40,8 +54,67 @@
     <setting file="file://$PROJECT_DIR$/Source/Castlebound/Public/EnumButtonList.h" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000018083235" />
+      <entry key="S30" value="1.001218312541636" />
+      <entry key="S60" value="1.03490433413827" />
+      <entry key="M2" value="1.1868270166176988" />
+      <entry key="M5" value="1.5111823750942797" />
+      <entry key="M10" value="1.7149701917522715" />
+      <entry key="M15" value="1.7995739268122715" />
+      <entry key="M30" value="1.8941889771252334" />
+      <entry key="H1" value="1.9456156603637829" />
+      <entry key="H2" value="1.9724277147242273" />
+      <entry key="H4" value="1.9861174953950604" />
+      <entry key="D1" value="1.997672750954227" />
+      <entry key="W1" value="1.9996672037748517" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.6973718331752027" />
+      <entry key="MS500" value="0.9304496577030154" />
+      <entry key="S2" value="0.9821395952633915" />
+      <entry key="S5" value="0.9928171898989521" />
+      <entry key="S10" value="0.9964021243576879" />
+      <entry key="S30" value="1.000008716197201" />
+      <entry key="S60" value="1.0341765983846098" />
+      <entry key="M2" value="1.186185995946099" />
+      <entry key="M5" value="1.5106891510792606" />
+      <entry key="M10" value="1.7146491631945524" />
+      <entry key="M15" value="1.799339309140569" />
+      <entry key="M30" value="1.894060149558554" />
+      <entry key="H1" value="1.9455481160209949" />
+      <entry key="H2" value="1.9723931264533274" />
+      <entry key="H4" value="1.986099992914015" />
+      <entry key="D1" value="1.9976698045638326" />
+      <entry key="W1" value="1.9996667821392238" />
+    </decayedShown>
+  </component>
   <component name="ProblemsViewState">
-    <option name="selectedTabId" value="Toolset" />
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1,
@@ -52,33 +125,33 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;Uproject.Castlebound.executor&quot;: &quot;Run&quot;,
-    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;ezargs.lastUsed&quot;: &quot;conveyor&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;brendon-final-sprint-(buttons-and-last-platform)&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;rider.unittesting.toolwindow.stripe.button.shown&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;CodeLensConfigurable&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Uproject.Castlebound.executor": "Run",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "ezargs.lastUsed": "conveyor",
+    "git-widget-placeholder": "brendon-final-sprint-(buttons-and-last-platform)",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "rider.unittesting.toolwindow.stripe.button.shown": "true",
+    "settings.editor.selected.configurable": "CodeLensConfigurable"
   },
-  &quot;keyToStringList&quot;: {
-    &quot;ezargs.argumentsList&quot;: [
-      &quot;conveyor&quot;
+  "keyToStringList": {
+    "ezargs.argumentsList": [
+      "conveyor"
     ]
   }
-}</component>
+}]]></component>
   <component name="RunManager">
     <configuration name="Castlebound" type="Uproject" factoryName="rider.uproject">
       <configuration_1 setup="1">
