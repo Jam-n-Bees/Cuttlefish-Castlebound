@@ -16,7 +16,7 @@
 	"Modules": [
 		{
 			"Name": "DesignerToolsPlugin",
-			"Type": "Runtime",
+			"Type": "Editor",
 			"LoadingPhase": "PreLoadingScreen"
 		}
 	]
