@@ -32,7 +32,7 @@ void AEndBox::Tick(float DeltaTime)
 	Super::Tick(DeltaTime);
 	TArray<AActor*> OverlapActors;
 	EndBoxCollider->GetOverlappingActors(OverlapActors);
-	if (OverlapActors.Num() == 2 && !LevelToLoad.IsNull)
+	if (OverlapActors.Num() == 2 && !LevelToLoad.IsNull())
 	{
 		UGameplayStatics::OpenLevelBySoftObjectPtr(GetWorld(), LevelToLoad);
 	}
