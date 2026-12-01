@@ -14,7 +14,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4de55ca6-d36b-4eb4-999a-d88b095adfb2" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/Content/ThirdPerson/Blueprints/BP_KnightCharacter.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/ThirdPerson/Blueprints/BP_KnightCharacter.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.Castlebound.dir/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Castlebound.dir/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -29,10 +29,7 @@
   </component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/../../../../../Program Files/Epic Games/UE_5.6/Engine/Source/Runtime/Engine/Classes/Engine/DataAsset.h" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/../../../../../Program Files/Epic Games/UE_5.6/Engine/Source/Runtime/Engine/Classes/GameFramework/Actor.h" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/../../../../../Program Files/Epic Games/UE_5.6/Engine/Source/Runtime/Engine/Classes/GameFramework/Character.h" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/../../../../../Program Files/Epic Games/UE_5.6/Engine/Source/Runtime/UMG/Public/Components/Image.h" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Castlebound.uproject" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Plugins/DesignerToolsPlugin/DesignerToolsPlugin.uplugin" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Plugins/DesignerToolsPlugin/Source/DesignerToolsPlugin/Public/DesignerToolsPluginBPLibrary.h" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Source/Castlebound/Private/BP_ConveyorBase_C.cpp" root0="FORCE_HIGHLIGHTING" />
@@ -41,67 +38,8 @@
     <setting file="file://$PROJECT_DIR$/Source/Castlebound/Public/EnumButtonList.h" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
-  <component name="NextEditCompletionFeaturesState">
-    <decayedCancelled>
-      <entry key="MS100" value="1.1528300347115086" />
-      <entry key="MS500" value="1.6868181167148113" />
-      <entry key="S2" value="1.9103542741636312" />
-      <entry key="S5" value="1.9631283668225656" />
-      <entry key="S10" value="1.9813910384275277" />
-      <entry key="S30" value="1.994968840365065" />
-      <entry key="S60" value="2.031669410312591" />
-      <entry key="M2" value="2.1849706614938302" />
-      <entry key="M5" value="2.5102364550707392" />
-      <entry key="M10" value="2.7144333675386547" />
-      <entry key="M15" value="2.7991983691614752" />
-      <entry key="M30" value="2.8939913152591483" />
-      <entry key="H1" value="2.9455141435510415" />
-      <entry key="H2" value="2.972376256157402" />
-      <entry key="H4" value="2.986091587366671" />
-      <entry key="D1" value="2.9976684078036855" />
-      <entry key="W1" value="2.9996665827047453" />
-    </decayedCancelled>
-    <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
-    </decayedSelected>
-    <decayedShown>
-      <entry key="MS100" value="0.2594093961825031" />
-      <entry key="MS500" value="1.325867798316337" />
-      <entry key="S2" value="1.8044492525369988" />
-      <entry key="S5" value="1.9193387654833125" />
-      <entry key="S10" value="1.9592511503993535" />
-      <entry key="S30" value="1.987524926529946" />
-      <entry key="S60" value="2.0278181301410383" />
-      <entry key="M2" value="2.182766510613796" />
-      <entry key="M5" value="2.509117592821282" />
-      <entry key="M10" value="2.7137994169952973" />
-      <entry key="M15" value="2.7987551079143462" />
-      <entry key="M30" value="2.8937581494220144" />
-      <entry key="H1" value="2.9453944255143827" />
-      <entry key="H2" value="2.9723155798394836" />
-      <entry key="H4" value="2.9860610405541625" />
-      <entry key="D1" value="2.9976632873145843" />
-      <entry key="W1" value="2.999665850482515" />
-    </decayedShown>
-  </component>
   <component name="ProblemsViewState">
-    <option name="selectedTabId" value="CurrentFile" />
+    <option name="selectedTabId" value="Toolset" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1,
@@ -112,33 +50,33 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;Uproject.Castlebound.executor&quot;: &quot;Run&quot;,
-    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;ezargs.lastUsed&quot;: &quot;conveyor&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;designer&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;rider.unittesting.toolwindow.stripe.button.shown&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;CodeLensConfigurable&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Uproject.Castlebound.executor": "Run",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "ezargs.lastUsed": "conveyor",
+    "git-widget-placeholder": "fraser-current",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "rider.unittesting.toolwindow.stripe.button.shown": "true",
+    "settings.editor.selected.configurable": "CodeLensConfigurable"
   },
-  &quot;keyToStringList&quot;: {
-    &quot;ezargs.argumentsList&quot;: [
-      &quot;conveyor&quot;
+  "keyToStringList": {
+    "ezargs.argumentsList": [
+      "conveyor"
     ]
   }
-}</component>
+}]]></component>
   <component name="RunManager">
     <configuration name="Castlebound" type="Uproject" factoryName="rider.uproject">
       <configuration_1 setup="1">

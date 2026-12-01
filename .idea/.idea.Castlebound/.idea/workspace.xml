@@ -16,18 +16,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="31b6fabb-b780-4ad3-bee2-0cf18579ed37" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.Castlebound.dir/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Castlebound.dir/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Castlebound/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Castlebound/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/BrendonStuff/BP_Conveyor.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/BrendonStuff/BP_Conveyor.uasset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/BrendonStuff/BP_ConveyorSmall_Right.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/BrendonStuff/BP_ConveyorSmall_Right.uasset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/BrendonStuff/BP_Conveyor_SmallLeft.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/BrendonStuff/BP_Conveyor_SmallLeft.uasset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/BrendonStuff/BP_VerticalAscend.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/BrendonStuff/BP_VerticalAscend.uasset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/BrendonStuff/Switches/BPF_ReadButtonBool.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/BrendonStuff/Switches/BPF_ReadButtonBool.uasset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/BrendonStuff/Switches/BP_ConduitTemplate.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/BrendonStuff/Switches/BP_ConduitTemplate.uasset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/BrendonStuff/BrendonTestLevel/2/KF/0GDNLYBPLXUFMAFMIZOIA8.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/BrendonStuff/BrendonTestLevel/8/QZ/5H5EARAG6NPGASCP7SK7EO.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/BrendonStuff/BrendonTestLevel/E/QP/8SXVGSA2U4IR4UCV28ZO77.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/__ExternalActors__/BrendonStuff/BrendonTestLevel/E/QP/8SXVGSA2U4IR4UCV28ZO77.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/EndScreenLevel.umap" beforeDir="false" afterPath="$PROJECT_DIR$/Content/EndScreenLevel.umap" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/LevelPrototyping/Interactable/BP_EndBox.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/LevelPrototyping/Interactable/BP_EndBox.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/UI/BP_Crosshair_FB.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/UI/WBP_Crosshair_ETF.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/UI/WBP_KeyPad_ETF.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/84/5TNCUOY69L40LJWLA9MWO0.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/84/5TNCUOY69L40LJWLA9MWO0.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/Castlebound/Private/EndBox.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/Castlebound/Private/EndBox.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/Castlebound/Public/EndBox.h" beforeDir="false" afterPath="$PROJECT_DIR$/Source/Castlebound/Public/EndBox.h" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,27 +35,30 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="HighlightingSettingsPerFile">
-    <setting file="file://$PROJECT_DIR$/Source/Castlebound/Private/BP_ConveyorBase_C.cpp" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Source/Castlebound/Private/EndBox.cpp" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Source/Castlebound/Private/MyClass.cpp" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Source/Castlebound/Public/EndBox.h" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Source/Castlebound/Public/MyClass.h" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0" />
-      <entry key="M2" value="1.0" />
-      <entry key="M5" value="1.0" />
-      <entry key="M10" value="1.0" />
-      <entry key="M15" value="1.0" />
-      <entry key="M30" value="1.0" />
-      <entry key="H1" value="1.0" />
-      <entry key="H2" value="1.0" />
-      <entry key="H4" value="1.0" />
-      <entry key="D1" value="1.0" />
-      <entry key="W1" value="1.0" />
+      <entry key="MS100" value="1.8899324779404683" />
+      <entry key="MS500" value="4.994054856946432" />
+      <entry key="S2" value="8.482052101869531" />
+      <entry key="S5" value="9.849779405980748" />
+      <entry key="S10" value="10.397263189093067" />
+      <entry key="S30" value="10.795833294253402" />
+      <entry key="S60" value="11.046269821261292" />
+      <entry key="M2" value="11.973485526923797" />
+      <entry key="M5" value="14.235799417388591" />
+      <entry key="M10" value="15.860167537615403" />
+      <entry key="M15" value="16.632295178873704" />
+      <entry key="M30" value="17.625401875768816" />
+      <entry key="H1" value="18.249932070194138" />
+      <entry key="H2" value="18.606741822734957" />
+      <entry key="H4" value="18.798445734920122" />
+      <entry key="D1" value="18.96568941961441" />
+      <entry key="W1" value="18.995080434144267" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -80,23 +80,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.5285090202806901" />
-      <entry key="MS500" value="0.880259013563151" />
-      <entry key="S2" value="0.9686181892266277" />
-      <entry key="S5" value="0.9873270783004776" />
-      <entry key="S10" value="0.99364333555883" />
-      <entry key="S30" value="0.997876606243217" />
-      <entry key="S60" value="0.9989377389223099" />
-      <entry key="M2" value="0.9994687283363647" />
-      <entry key="M5" value="0.999787457454996" />
-      <entry key="M10" value="0.9998937230801062" />
-      <entry key="M15" value="0.9999291474650355" />
-      <entry key="M30" value="0.9999645731049853" />
-      <entry key="H1" value="0.9999822863956067" />
-      <entry key="H2" value="0.9999911431585815" />
-      <entry key="H4" value="0.9999955715694853" />
-      <entry key="D1" value="0.9999992619268857" />
-      <entry key="W1" value="0.9999998945609503" />
+      <entry key="MS100" value="1.732210700903679" />
+      <entry key="MS500" value="4.849892598857886" />
+      <entry key="S2" value="8.25062363370971" />
+      <entry key="S5" value="9.69838879395051" />
+      <entry key="S10" value="10.307572770626837" />
+      <entry key="S30" value="10.762212624994609" />
+      <entry key="S60" value="11.026542500438946" />
+      <entry key="M2" value="11.95587003679205" />
+      <entry key="M5" value="14.220641218856256" />
+      <entry key="M10" value="15.8495283244954" />
+      <entry key="M15" value="16.62418056168784" />
+      <entry key="M30" value="17.620655028910292" />
+      <entry key="H1" value="18.247332380647908" />
+      <entry key="H2" value="18.60537581654918" />
+      <entry key="H4" value="18.797744744670585" />
+      <entry key="D1" value="18.965569953178655" />
+      <entry key="W1" value="18.995063301105642" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -121,7 +121,7 @@
     &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
     &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
     &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;brendon-final-sprint-(buttons-and-last-platform)&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;fraser-current&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
