@@ -2,7 +2,9 @@
 
 
 #include "EndBox.h"
+
 #include "Components/BoxComponent.h"
+#include "Kismet/GameplayStatics.h"
 
 // Sets default values
 AEndBox::AEndBox()
@@ -11,8 +13,8 @@ AEndBox::AEndBox()
 	RootComponent = EndBoxCollider;
 	EndBoxCollider->InitBoxExtent(FVector(50.0f, 50.0f, 50.0f));
 	EndBoxCollider->SetCollisionProfileName(TEXT("Trigger"));
-	
- 	// Set this actor to call Tick() every frame.  You can turn this off to improve performance if you don't need it.
+
+	// Set this actor to call Tick() every frame.  You can turn this off to improve performance if you don't need it.
 	PrimaryActorTick.bCanEverTick = true;
 
 }
@@ -21,13 +23,18 @@ AEndBox::AEndBox()
 void AEndBox::BeginPlay()
 {
 	Super::BeginPlay();
-	
+
 }
 
 // Called every frame
 void AEndBox::Tick(float DeltaTime)
 {
 	Super::Tick(DeltaTime);
+	TArray<AActor*> OverlapActors;
+	EndBoxCollider->GetOverlappingActors(OverlapActors);
+	if (OverlapActors.Num() == 2 && !LevelToLoad.IsNull)
+	{
+		UGameplayStatics::OpenLevelBySoftObjectPtr(GetWorld(), LevelToLoad);
+	}
 
 }
-
