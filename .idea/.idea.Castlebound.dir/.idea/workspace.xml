@@ -15,9 +15,13 @@
   <component name="ChangeListManager">
     <list default="true" id="4de55ca6-d36b-4eb4-999a-d88b095adfb2" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Castlebound.dir/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Castlebound.dir/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.Castlebound/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Castlebound/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/LevelPrototyping/Interactable/BP_EndBox.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/LevelPrototyping/Interactable/BP_EndBox.uasset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Source/Castlebound/Private/EndBox.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/Castlebound/Private/EndBox.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/MainMenuLevel.umap" beforeDir="false" afterPath="$PROJECT_DIR$/Content/MainMenuLevel.umap" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/ThirdPerson/Blueprints/BP_Collectible.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/ThirdPerson/Blueprints/BP_Collectible.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/ThirdPerson/Lewis/Castlebound_Greybox/2/6V/3HQIP3TT0RNDSZWZYCK3LZ.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/ThirdPerson/Lewis/Castlebound_Greybox/4/0S/1RUMM7A5U0I38G2UV4SWT2.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/ThirdPerson/Lewis/Castlebound_Greybox/8/3N/EG6O29FEIOGFIIVDTOWHF4.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/ThirdPerson/Lewis/Castlebound_Greybox/C/2T/1BS3KH9L2NYDVZJNI49LOT.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/ThirdPerson/Lewis/Castlebound_Greybox/E/EN/OWFX2PAKAEPGVEUBPMHNBD.uasset" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
