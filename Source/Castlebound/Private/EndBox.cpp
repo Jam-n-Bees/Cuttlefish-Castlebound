@@ -32,9 +32,9 @@ void AEndBox::Tick(float DeltaTime)
 	Super::Tick(DeltaTime);
 	TArray<AActor*> OverlapActors;
 	EndBoxCollider->GetOverlappingActors(OverlapActors);
-	if (OverlapActors.Num() == 2 && !LevelToLoad.IsNull())
+	if (OverlapActors.Num() == 2 && !LevelToLoad.IsNull()) //if more than 2 actors overlap the box + null check for level
 	{
-		UGameplayStatics::OpenLevelBySoftObjectPtr(GetWorld(), LevelToLoad);
+		UGameplayStatics::OpenLevelBySoftObjectPtr(GetWorld(), LevelToLoad); //load level configured in-engine
 	}
 
 }
