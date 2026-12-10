@@ -17,7 +17,7 @@ public:
 	UPROPERTY(EditDefaultsOnly, Category = "Components") 
 	class UBoxComponent* EndBoxCollider;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Level Loading")
-	TSoftObjectPtr<UWorld> LevelToLoad;
+	TSoftObjectPtr<UWorld> LevelToLoad; //level to be later loaded when the player beats the level (should be end screen level)
 
 protected:
 	// Called when the game starts or when spawned
