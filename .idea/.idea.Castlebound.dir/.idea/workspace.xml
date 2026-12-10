@@ -15,9 +15,10 @@
   <component name="ChangeListManager">
     <list default="true" id="4de55ca6-d36b-4eb4-999a-d88b095adfb2" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Castlebound.dir/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Castlebound.dir/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/BrendonStuff/BrendonTestLevel.umap" beforeDir="false" afterPath="$PROJECT_DIR$/Content/BrendonStuff/BrendonTestLevel.umap" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Content/LevelBuilding/MovingPlatforms/BP_MovePlatformBase_FlatPlat.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/LevelBuilding/MovingPlatforms/BP_MovePlatformBase_FlatPlat.uasset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/BrendonStuff/BrendonTestLevel/5/ZD/I5B2DO7DRZJQ424R8CN948.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/BrendonStuff/BrendonTestLevel/B/QA/XE46EIHK8Y7AJ2RE56LYQ5.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/__ExternalActors__/BrendonStuff/BrendonTestLevel/B/QA/XE46EIHK8Y7AJ2RE56LYQ5.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/ShareCamera/BP_SharedCamera.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/ShareCamera/BP_SharedCamera.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/BrendonStuff/BrendonTestLevel/4/HG/FJOTMLSOTMU3HAPTAI1CGS.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/__ExternalActors__/BrendonStuff/BrendonTestLevel/4/HG/FJOTMLSOTMU3HAPTAI1CGS.uasset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,6 +33,7 @@
   </component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/../../../../../Program Files/Epic Games/UE_5.6/Engine/Source/Runtime/Engine/Classes/Engine/DataAsset.h" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/../../../../../Program Files/Epic Games/UE_5.6/Engine/Source/Runtime/Engine/Classes/GameFramework/Actor.h" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/../../../../../Program Files/Epic Games/UE_5.6/Engine/Source/Runtime/Engine/Classes/GameFramework/Character.h" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/../../../../../Program Files/Epic Games/UE_5.6/Engine/Source/Runtime/UMG/Public/Components/Image.h" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Plugins/DesignerToolsPlugin/DesignerToolsPlugin.uplugin" root0="FORCE_HIGHLIGHTING" />
